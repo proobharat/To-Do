@@ -25,4 +25,5 @@ button{
 
 input{
     font-weight: 800;
+    background: linear-gradient(to right , rgb(53, 213, 128) ,rgb(62, 103, 226));
 }
